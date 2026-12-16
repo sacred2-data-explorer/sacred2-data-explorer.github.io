@@ -34,7 +34,7 @@ SOFTWARE.
 ---
 
 Name: zod
-Version: 4.6.5
+Version: 4.6.7
 License: MIT
 Private: false
 Description: TypeScript-first schema declaration and validation library with static type inference
@@ -69,7 +69,7 @@ SOFTWARE.
 ---
 
 Name: @vue/shared
-Version: 3.5.43
+Version: 3.5.47
 License: MIT
 Private: false
 Description: internal utils shared across @vue packages
@@ -104,7 +104,7 @@ THE SOFTWARE.
 ---
 
 Name: @vue/reactivity
-Version: 3.5.43
+Version: 3.5.47
 License: MIT
 Private: false
 Description: @vue/reactivity
@@ -139,7 +139,7 @@ THE SOFTWARE.
 ---
 
 Name: @vue/runtime-core
-Version: 3.5.43
+Version: 3.5.47
 License: MIT
 Private: false
 Description: @vue/runtime-core
@@ -174,7 +174,7 @@ THE SOFTWARE.
 ---
 
 Name: @vue/runtime-dom
-Version: 3.5.43
+Version: 3.5.47
 License: MIT
 Private: false
 Description: @vue/runtime-dom
@@ -209,7 +209,7 @@ THE SOFTWARE.
 ---
 
 Name: vue-router
-Version: 5.3.1
+Version: 5.7.2
 License: MIT
 Private: false
 Repository: git+https://github.com/vuejs/router.git
@@ -243,10 +243,10 @@ SOFTWARE.
 ---
 
 Name: quasar
-Version: 2.19.3
+Version: 2.36.0
 License: MIT
 Private: false
-Description: Build high-performance VueJS user interfaces (SPA, PWA, SSR, Mobile and Desktop) in record time
+Description: Enterprise-ready, AI-ready cross-platform Vue.js framework: high-performance, accessible components for SPA, PWA, SSR, SSG, mobile and desktop apps, with documentation your AI coding agent reads offline
 Repository: git+https://github.com/quasarframework/quasar.git
 Homepage: https://quasar.dev
 Author: Razvan Stoenescu <razvan.stoenescu@gmail.com> (https://quasar.dev)
